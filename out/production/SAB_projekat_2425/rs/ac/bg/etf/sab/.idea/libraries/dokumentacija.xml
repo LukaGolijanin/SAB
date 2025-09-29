@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="dokumentacija">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/dokumentacija/member-search-index.zip!/" />
+      <root url="jar://$PROJECT_DIR$/dokumentacija/package-search-index.zip!/" />
+      <root url="jar://$PROJECT_DIR$/dokumentacija/type-search-index.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
